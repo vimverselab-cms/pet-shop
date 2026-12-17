@@ -1,0 +1,419 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Free treat on orders over ৳2,500",
+  "text2": "Same-day inside Banani & Gulshan",
+  "text3": "Cash on delivery, always",
+  "text4": "Grooming slots open this week",
+  "text5": "Free treat on orders over ৳2,500",
+  "text6": "Same-day inside Banani & Gulshan",
+  "text7": "Cash on delivery, always",
+  "text8": "Grooming slots open this week",
+  "text9": "Pawfect",
+  "text10": "BD",
+  "link2": {
+    "text": "Cats",
+    "href": "/?pet=cats#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Dogs",
+    "href": "/?pet=dogs#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Birds",
+    "href": "/?pet=birds#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Fish",
+    "href": "/?pet=fish#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Care services",
+    "href": "/care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Search the shop",
+  "text12": "0",
+  "link8": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Care services",
+    "href": "/#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Appointment",
+  "text14": "Grooming & vet",
+  "text15": "A calmer kind",
+  "text16": "of appointment.",
+  "text17": "Tell us about your pet, pick a day and a two-hour window. We confirm the exact slot on WhatsApp — no prepayment, no waiting room drama.",
+  "text18": "One pet per groomer",
+  "text19": "Licensed vet",
+  "text20": "Photo updates",
+  "text21": "1",
+  "text22": "What does your pet need?",
+  "text23": "Grooming takes place at the shop in Banani. Vet checks can be at the shop or at home. Prices are paid after the appointment.",
+  "text24": "2",
+  "text25": "Who is coming in?",
+  "text26": "Pet's name",
+  "text27": "Type",
+  "text28": "Cat",
+  "text29": "Dog",
+  "text30": "Bird",
+  "text31": "Fish",
+  "text32": "Breed",
+  "text33": "(optional)",
+  "text34": "Age",
+  "text35": "Weight",
+  "text36": "Vaccinated?",
+  "text37": "Not sure",
+  "text38": "Yes, up to date",
+  "text39": "No / overdue",
+  "text40": "Save this pet in this browser for next time.",
+  "text41": "3",
+  "text42": "When, and where?",
+  "text43": "Preferred date",
+  "text44": "Time window",
+  "text45": "We book in two-hour windows and confirm the exact time on WhatsApp. Appointments up to 60 days ahead.",
+  "text46": "At the shop",
+  "text47": "Banani, Dhaka · relaxed grooming room",
+  "text48": "Home visit",
+  "text49": "Inside Dhaka · travel charge confirmed on WhatsApp",
+  "text50": "Home address",
+  "text51": "4",
+  "text52": "Your details",
+  "text53": "Your name",
+  "text54": "Phone number",
+  "text55": "Anything we should know?",
+  "text56": "(optional)",
+  "text57": "Appointment request",
+  "text58": "Service",
+  "text59": "Choose a service",
+  "text60": "Price",
+  "text61": "Duration",
+  "text62": "Pet",
+  "text63": "Your pet",
+  "text64": "Date",
+  "text65": "Location",
+  "text66": "At the shop",
+  "text67": "Total",
+  "text68": "৳0",
+  "text69": "Request appointment",
+  "text70": "Nothing is charged here. Pay at the shop after the appointment. By sending you agree to our",
+  "link10": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text71": "and",
+  "link12": {
+    "text": "booking policy",
+    "href": "/policy#delivery",
+    "target": "_blank",
+    "rel": null,
+    "title": null
+  },
+  "text72": "Home visits are inside Dhaka only. A travel charge is confirmed on WhatsApp before the visit.",
+  "text73": "Slot requested",
+  "text74": "Press send in WhatsApp and we will confirm the appointment.",
+  "text75": "Ref:",
+  "link13": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link14": {
+    "text": "Continue shopping",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text76": "1",
+  "text77": "Press send in WhatsApp. The message already has the service, pet details and your preferred window.",
+  "text78": "2",
+  "text79": "We reply with the exact time and the groomer or vet who will see your pet. If the slot is full, we offer the nearest alternative.",
+  "text80": "3",
+  "text81": "Arrive five minutes early, or make sure someone is home for a visit. Payment is after the appointment, in cash or bKash.",
+  "text82": "Pawfect",
+  "text83": "BD",
+  "text84": "A small pet shop in Banani with a big soft spot for animals. Food, toys and everyday care — plus groomers and vets we would trust with our own.",
+  "text85": "Shop by pet",
+  "link15": {
+    "text": "Cats",
+    "href": "/?pet=cats#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Dogs",
+    "href": "/?pet=dogs#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Birds",
+    "href": "/?pet=birds#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Fish",
+    "href": "/?pet=fish#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "All products",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text86": "Care",
+  "link20": {
+    "text": "Grooming",
+    "href": "/care?service=groom-full",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Vet visits",
+    "href": "/care?service=vet-check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Boarding",
+    "href": "/care?service=boarding-day",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Puppy training",
+    "href": "/care?service=training-puppy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Book an appointment",
+    "href": "/care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text87": "Help",
+  "text88": "Delivery:",
+  "text89": "৳70",
+  "text90": "inside,",
+  "text91": "৳150",
+  "text92": "outside",
+  "link25": {
+    "text": "Returns & refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Visit & contact",
+  "text94": "WhatsApp",
+  "text95": "+880 1817-807594",
+  "text96": "+880 1817-807594",
+  "text97": "hello@pawfectbd.com",
+  "text98": "Shop 4, House 27, Road 11, Banani, Dhaka 1213",
+  "text99": "Sat–Thu, 10:00 am – 8:00 pm",
+  "text100": "Friday, 3:00 pm – 8:00 pm",
+  "text101": "Get pet care tips on WhatsApp",
+  "text102": "One short message a week: weather warnings, grooming reminders and the occasional shop discount.",
+  "text103": "Join the list",
+  "text104": "1",
+  "text105": "Fill your bag",
+  "text106": "Add food, toys or a care service. Pick sizes and quantities.",
+  "text107": "2",
+  "text108": "Send on WhatsApp",
+  "text109": "Checkout builds the message. You press send — we confirm stock.",
+  "text110": "3",
+  "text111": "Pay when it arrives",
+  "text112": "Cash on delivery. Grooming and vet visits are paid at the shop.",
+  "text113": "2026",
+  "text114": "Pawfect BD",
+  "text115": ". Made in Dhaka with fur on everything.",
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Refund & return",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Delivery & booking",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text116": "Cash on delivery",
+  "text117": "bKash",
+  "text118": "Nagad",
+  "link33": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text119": "Your bag",
+  "text120": "Good choices",
+  "text121": "Subtotal",
+  "text122": "৳0",
+  "text123": "Delivery ৳70 inside Dhaka · ৳150 outside. Cash on delivery.",
+  "link34": {
+    "text": "Checkout",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Keep shopping",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text124": "Pawfect",
+  "text125": "BD",
+  "text126": "Search products",
+  "link36": {
+    "text": "Cats",
+    "href": "/?pet=cats#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Dogs",
+    "href": "/?pet=dogs#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Birds",
+    "href": "/?pet=birds#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Fish",
+    "href": "/?pet=fish#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Care services",
+    "href": "/care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text127": "Appearance",
+  "text128": "Chat with the shop",
+  "text129": "Delivery ৳70 inside Dhaka, ৳150 outside. Cash on delivery. Shop open Sat–Thu, 10 am – 8 pm.",
+  "text130": "Ask about your pet"
+}

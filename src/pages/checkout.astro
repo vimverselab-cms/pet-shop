@@ -1,0 +1,496 @@
+---
+// Migrated from checkout.html. Texts, links and images live in content/data/checkout.json.
+import data from '../../content/data/checkout.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/checkout.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {},
+    bodyAttrs: {"data-page":"checkout","id":"top"},
+    styles: ["https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+    (function () {
+      var el = document.documentElement;
+      el.classList.add("js");
+      try {
+        var saved = localStorage.getItem("pf.theme.v1");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) el.classList.add("dark");
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", dark ? "#171110" : "#FFF8EE");
+      } catch (e) {}
+    })();
+  </script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            bg: "var(--bg)", soft: "var(--bg-soft)", surface: "var(--surface)", surface2: "var(--surface-2)",
+            surface3: "var(--surface-3)", ink: "var(--text)", muted: "var(--muted)", line: "var(--border)",
+            brand: { DEFAULT: "var(--primary)", strong: "var(--primary-strong)", ink: "var(--primary-ink)" },
+            accent: { DEFAULT: "var(--accent)", ink: "var(--accent-ink)" },
+            sun: "var(--sun)", ok: "var(--ok)", sale: "var(--sale)"
+          },
+          fontFamily: {
+            display: ['"Baloo 2"', "ui-rounded", "system-ui", "sans-serif"],
+            sans: ["Nunito", "system-ui", "sans-serif"]
+          },
+          borderRadius: { card: "28px", media: "20px", field: "16px" },
+          boxShadow: { soft: "var(--shadow-soft)", lift: "var(--shadow-lift)" },
+          maxWidth: { reading: "68ch" },
+          transitionTimingFunction: { pop: "cubic-bezier(.22,1,.36,1)" }
+        }
+      }
+    };
+  </script>
+  </Fragment>
+
+  <a {...cms.field('link1', 'link', { class: "skip-link" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+  <div class="ticker" aria-label="Shop announcements">
+    <div class="marquee">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="ticker-item"><i data-lucide="gift"></i> <span data-free-treat-text="" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></span>
+          <span class="ticker-item"><i data-lucide="truck"></i> <span {...cms.field('text2', 'text')}>{cms.text('text2')}</span></span>
+          <span class="ticker-item"><i data-lucide="banknote"></i> <span {...cms.field('text3', 'text')}>{cms.text('text3')}</span></span>
+          <span class="ticker-item"><i data-lucide="scissors"></i> <span {...cms.field('text4', 'text')}>{cms.text('text4')}</span></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="ticker-item"><i data-lucide="gift"></i> <span data-free-treat-text="" {...cms.field('text5', 'text')}>{cms.text('text5')}</span></span>
+          <span class="ticker-item"><i data-lucide="truck"></i> <span {...cms.field('text6', 'text')}>{cms.text('text6')}</span></span>
+          <span class="ticker-item"><i data-lucide="banknote"></i> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></span>
+          <span class="ticker-item"><i data-lucide="scissors"></i> <span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head" id="site-head">
+    <div class="container-x">
+      <div class="head-inner">
+        <a class="brand" href="/" aria-label="Pawfect BD home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="16.2" rx="6.2" ry="4.8"></ellipse><ellipse cx="5.3" cy="9.2" rx="2.4" ry="3.2" transform="rotate(-18 5.3 9.2)"></ellipse><ellipse cx="9.8" cy="6.9" rx="2.4" ry="3.2" transform="rotate(-6 9.8 6.9)"></ellipse><ellipse cx="14.4" cy="6.9" rx="2.4" ry="3.2" transform="rotate(7 14.4 6.9)"></ellipse><ellipse cx="18.7" cy="9.4" rx="2.1" ry="2.9" transform="rotate(20 18.7 9.4)"></ellipse></svg>
+          </span>
+          <span class="brand-word"><span {...cms.field('text9', 'text')}>{cms.text('text9')}</span><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-0.5 ml-2" aria-label="Primary">
+          <a {...cms.field('link2', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+          <a {...cms.field('link3', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+          <a {...cms.field('link4', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+          <a {...cms.field('link5', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+          <a {...cms.field('link6', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+          <a {...cms.field('link7', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+        </nav>
+        <div class="ml-auto flex items-center gap-1">
+          <form class="head-search" id="head-search" action="/" method="get" role="search">
+            <label for="head-q" {...cms.field('text11', 'text', { class: "sr-only" })}>{cms.text('text11')}</label>
+            <input id="head-q" name="q" type="search" placeholder="Search food, toys…" autocomplete="off" />
+            <button type="submit" aria-label="Search products"><i data-lucide="search"></i></button>
+          </form>
+          <button class="icon-btn md:hidden" type="button" data-search-toggle="" aria-controls="head-search" aria-expanded="false" aria-label="Open search"><i data-lucide="search"></i></button>
+          <button class="icon-btn theme-toggle" type="button" data-theme-toggle="" aria-label="Switch to dark theme" aria-pressed="false">
+            <i data-lucide="sun" class="icon-sun"></i><i data-lucide="moon" class="icon-moon"></i>
+          </button>
+          <button class="bag-btn" type="button" data-open-bag="" aria-controls="bag-overlay" aria-label="Open your bag">
+            <i data-lucide="shopping-bag"></i>
+            <span data-bag-badge="" {...cms.field('text12', 'text', { class: "bag-badge is-empty" })}>{cms.text('text12')}</span>
+          </button>
+          <button class="icon-btn lg:hidden" type="button" data-open-menu="" aria-controls="nav-overlay" aria-expanded="false" aria-label="Open menu"><i data-lucide="menu"></i></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container-x page-head">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a {...cms.field('link8', 'link')}><span data-cms-text>{cms.text('link8.text')}</span></a><i data-lucide="chevron-right"></i>
+        <a {...cms.field('link9', 'link')}><span data-cms-text>{cms.text('link9.text')}</span></a><i data-lucide="chevron-right"></i>
+        <span aria-current="page" {...cms.field('text13', 'text')}>{cms.text('text13')}</span>
+      </nav>
+
+      <div id="checkout-intro" style="margin-top:1.4rem">
+        <div class="grid gap-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
+          <div>
+            <span {...cms.field('text14', 'text', { class: "eyebrow" })}>{cms.text('text14')}</span>
+            <h1 style="margin-top:.6rem" {...cms.field('text15', 'text', { class: "display-2" })}>{cms.text('text15')}</h1>
+            <p style="margin-top:.8rem" {...cms.field('text16', 'text', { class: "lede" })}>{cms.text('text16')}</p>
+          </div>
+          <ol class="flex flex-wrap gap-x-4 gap-y-2 lg:justify-end" style="font-size:.74rem;font-weight:800;color:var(--muted)">
+            <li class="flex items-center gap-2"><span style="width:26px;height:26px;border-radius:9px;font-size:.76rem" {...cms.field('text17', 'text', { class: "step-no" })}>{cms.text('text17')}</span> <span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></li>
+            <li class="flex items-center gap-2"><span style="width:26px;height:26px;border-radius:9px;font-size:.76rem" {...cms.field('text19', 'text', { class: "step-no" })}>{cms.text('text19')}</span> <span {...cms.field('text20', 'text')}>{cms.text('text20')}</span></li>
+            <li class="flex items-center gap-2"><span style="width:26px;height:26px;border-radius:9px;font-size:.76rem" {...cms.field('text21', 'text', { class: "step-no" })}>{cms.text('text21')}</span> <span {...cms.field('text22', 'text')}>{cms.text('text22')}</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="empty-state" id="checkout-empty" hidden="" style="margin-top:2rem">
+        <span class="empty-art"><i data-lucide="shopping-bag"></i></span>
+        <h2 {...cms.field('text23', 'text', { class: "display-3" })}>{cms.text('text23')}</h2>
+        <p style="max-width:40ch;font-size:.9rem" {...cms.field('text24', 'text', { class: "lede" })}>{cms.text('text24')}</p>
+        <a {...cms.field('link10', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link10.text')}</span></a>
+      </div>
+
+      <div class="checkout-grid" id="checkout-main" style="margin-top:2rem">
+        <form class="form-card" id="checkout-form" novalidate="">
+          <div class="form-section">
+            <div class="form-section-head">
+              <span {...cms.field('text25', 'text', { class: "step-no" })}>{cms.text('text25')}</span>
+              <h2 {...cms.field('text26', 'text')}>{cms.text('text26')}</h2>
+            </div>
+            <div class="form-grid cols-2">
+              <div>
+                <label for="chk-name" {...cms.field('text27', 'text', { class: "label-x" })}>{cms.text('text27')}</label>
+                <input class="field" id="chk-name" name="name" type="text" autocomplete="name" placeholder="Nusrat Jahan" required="" maxlength="60" />
+              </div>
+              <div>
+                <label for="chk-phone" {...cms.field('text28', 'text', { class: "label-x" })}>{cms.text('text28')}</label>
+                <input class="field" id="chk-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01712 345 678" required="" maxlength="20" />
+                <p {...cms.field('text29', 'text', { class: "field-hint" })}>{cms.text('text29')}</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-head">
+              <span {...cms.field('text30', 'text', { class: "step-no" })}>{cms.text('text30')}</span>
+              <h2 {...cms.field('text31', 'text')}>{cms.text('text31')}</h2>
+            </div>
+
+            <div id="saved-wrap" hidden="" style="margin-bottom:1rem">
+              <div class="flex items-center justify-between gap-3" style="margin-bottom:.5rem">
+                <span style="margin:0" {...cms.field('text32', 'text', { class: "label-x" })}>{cms.text('text32')}</span>
+                <button type="button" id="clear-saved" style="font-size:.7rem" hidden="" {...cms.field('text33', 'text', { class: "link-arrow" })}>{cms.text('text33')}</button>
+              </div>
+              <div class="saved-grid" id="saved-grid"></div>
+            </div>
+
+            <div class="form-grid">
+              <div>
+                <label for="chk-address" {...cms.field('text34', 'text', { class: "label-x" })}>{cms.text('text34')}</label>
+                <textarea class="field" id="chk-address" name="address" rows="2" autocomplete="street-address" placeholder="House 27, Road 11, Block C, flat 4B" required="" maxlength="220"></textarea>
+              </div>
+              <div class="form-grid cols-3">
+                <div>
+                  <label for="chk-area" {...cms.field('text35', 'text', { class: "label-x" })}>{cms.text('text35')}</label>
+                  <input class="field" id="chk-area" name="area" type="text" placeholder="Banani" required="" maxlength="80" />
+                </div>
+                <div>
+                  <label for="chk-district" {...cms.field('text36', 'text', { class: "label-x" })}>{cms.text('text36')}</label>
+                  <select class="field" id="chk-district" name="district" autocomplete="address-level1" required=""></select>
+                </div>
+                <div>
+                  <label class="label-x" for="chk-postcode"><span {...cms.field('text37', 'text')}>{cms.text('text37')}</span> <span style="font-weight:600;text-transform:none;letter-spacing:0" {...cms.field('text38', 'text')}>{cms.text('text38')}</span></label>
+                  <input class="field" id="chk-postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="1213" maxlength="10" />
+                </div>
+              </div>
+              <label class="check-row">
+                <input type="checkbox" id="chk-save" checked="" />
+                <span {...cms.field('text39', 'text')}>{cms.text('text39')}</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-head">
+              <span {...cms.field('text40', 'text', { class: "step-no" })}>{cms.text('text40')}</span>
+              <h2 {...cms.field('text41', 'text')}>{cms.text('text41')}</h2>
+            </div>
+            <div class="zone-grid">
+              <label class="pick-card is-picked" data-zone-card="inside">
+                <input type="radio" name="zone" value="inside" checked="" />
+                <span class="pick-icon"><i data-lucide="building-2"></i></span>
+                <span>
+                  <strong {...cms.field('text42', 'text')}>{cms.text('text42')}</strong>
+                  <small><span data-zone-fee="inside" {...cms.field('text43', 'text')}>{cms.text('text43')}</span> <span {...cms.field('text44', 'text')}>{cms.text('text44')}</span></small>
+                </span>
+              </label>
+              <label class="pick-card" data-zone-card="outside">
+                <input type="radio" name="zone" value="outside" />
+                <span class="pick-icon"><i data-lucide="truck"></i></span>
+                <span>
+                  <strong {...cms.field('text45', 'text')}>{cms.text('text45')}</strong>
+                  <small><span data-zone-fee="outside" {...cms.field('text46', 'text')}>{cms.text('text46')}</span> <span {...cms.field('text47', 'text')}>{cms.text('text47')}</span></small>
+                </span>
+              </label>
+            </div>
+            <p {...cms.field('text48', 'text', { class: "field-hint" })}>{cms.text('text48')}</p>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-head">
+              <span {...cms.field('text49', 'text', { class: "step-no" })}>{cms.text('text49')}</span>
+              <h2 {...cms.field('text50', 'text')}>{cms.text('text50')}</h2>
+            </div>
+            <div class="zone-grid">
+              <label class="pick-card is-picked">
+                <input type="radio" name="payment" value="Cash on Delivery" checked="" />
+                <span class="pick-icon"><i data-lucide="banknote"></i></span>
+                <span>
+                  <strong {...cms.field('text51', 'text')}>{cms.text('text51')}</strong>
+                  <small {...cms.field('text52', 'text')}>{cms.text('text52')}</small>
+                </span>
+              </label>
+              <label class="pick-card" aria-disabled="true" style="opacity:.55;cursor:not-allowed">
+                <input type="radio" name="payment" value="Online" disabled="" />
+                <span class="pick-icon"><i data-lucide="credit-card"></i></span>
+                <span>
+                  <strong {...cms.field('text53', 'text')}>{cms.text('text53')}</strong>
+                  <small {...cms.field('text54', 'text')}>{cms.text('text54')}</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-head">
+              <span {...cms.field('text55', 'text', { class: "step-no" })}>{cms.text('text55')}</span>
+              <h2><span {...cms.field('text56', 'text')}>{cms.text('text56')}</span> <span style="font-weight:600;color:var(--muted);font-size:.78rem" {...cms.field('text57', 'text')}>{cms.text('text57')}</span></h2>
+            </div>
+            <label for="chk-note" {...cms.field('text58', 'text', { class: "sr-only" })}>{cms.text('text58')}</label>
+            <textarea class="field" id="chk-note" name="note" rows="2" placeholder="Call before coming, leave with the guard, use the back gate…" maxlength="200"></textarea>
+            <div class="form-error" id="checkout-error" role="alert"></div>
+          </div>
+        </form>
+
+        <aside class="summary-card" aria-label="Order summary">
+          <div class="summary-head flex items-center justify-between gap-3">
+            <h2 {...cms.field('text59', 'text')}>{cms.text('text59')}</h2>
+            <button type="button" style="font-size:.72rem" data-open-bag="" {...cms.field('text60', 'text', { class: "link-arrow" })}>{cms.text('text60')}</button>
+          </div>
+          <div class="summary-items" id="summary-items"></div>
+          <div class="summary-totals">
+            <div><span {...cms.field('text61', 'text', { class: "muted" })}>{cms.text('text61')}</span><span id="summary-subtotal" {...cms.field('text62', 'text')}>{cms.text('text62')}</span></div>
+            <div><span id="summary-delivery-label" {...cms.field('text63', 'text', { class: "muted" })}>{cms.text('text63')}</span><span id="summary-delivery" {...cms.field('text64', 'text')}>{cms.text('text64')}</span></div>
+            <div class="total"><span {...cms.field('text65', 'text')}>{cms.text('text65')}</span><span id="summary-total" {...cms.field('text66', 'text')}>{cms.text('text66')}</span></div>
+          </div>
+          <div class="summary-cta">
+            <button type="submit" form="checkout-form" id="checkout-submit" class="btn btn-wa btn-block" disabled="">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.54 2 2.08 6.46 2.08 11.96c0 1.76.46 3.45 1.33 4.95L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.09.81.83-3.01-.2-.31a8.14 8.14 0 0 1-1.25-4.32c0-4.5 3.66-8.16 8.16-8.16 4.5 0 8.16 3.66 8.16 8.16 0 4.5-3.66 8.17-8.16 8.17Zm4.47-6.11c-.24-.12-1.45-.71-1.67-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42-.14-.01-.3-.01-.46-.01-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.45-.59 1.65-1.17.2-.57.2-1.06.14-1.17-.06-.11-.22-.17-.46-.29Z"></path></svg> <span {...cms.field('text67', 'text')}>{cms.text('text67')}</span> </button>
+            <p><span {...cms.field('text68', 'text')}>{cms.text('text68')}</span> <a {...cms.field('link11', 'link')}><span data-cms-text>{cms.text('link11.text')}</span></a> <span {...cms.field('text69', 'text')}>{cms.text('text69')}</span> <a {...cms.field('link12', 'link')}><span data-cms-text>{cms.text('link12.text')}</span></a>.</p>
+            <p><span {...cms.field('text70', 'text')}>{cms.text('text70')}</span> <span data-config="delivery-inside" {...cms.field('text71', 'text')}>{cms.text('text71')}</span> <span {...cms.field('text72', 'text')}>{cms.text('text72')}</span> <span data-config="delivery-outside" {...cms.field('text73', 'text')}>{cms.text('text73')}</span> <span {...cms.field('text74', 'text')}>{cms.text('text74')}</span></p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="success-panel" id="checkout-success" aria-live="polite" style="margin-top:2rem">
+        <div class="success-check">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 25.5 20.5 34 37 15"></path>
+          </svg>
+        </div>
+        <h2 style="margin-top:1rem" {...cms.field('text75', 'text', { class: "display-2" })}>{cms.text('text75')}</h2>
+        <p id="success-copy" style="margin:.7rem auto 0;font-size:.92rem" {...cms.field('text76', 'text', { class: "lede" })}>{cms.text('text76')}</p>
+        <div class="ref-pill"><i data-lucide="ticket"></i> <span {...cms.field('text77', 'text')}>{cms.text('text77')}</span> <span id="success-ref">—</span></div>
+        <p id="success-total" style="margin-top:.6rem;font-weight:800;font-size:.9rem">—</p>
+        <div class="success-actions">
+          <a id="success-wa" {...cms.field('link13', 'link', { class: "btn btn-wa" })}>
+            <i data-lucide="message-circle"></i> <span data-cms-text>{cms.text('link13.text')}</span> </a>
+          <a {...cms.field('link14', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link14.text')}</span></a>
+        </div>
+        <div class="next-steps">
+          <div><span {...cms.field('text78', 'text', { class: "step-no" })}>{cms.text('text78')}</span><span {...cms.field('text79', 'text')}>{cms.text('text79')}</span></div>
+          <div><span {...cms.field('text80', 'text', { class: "step-no" })}>{cms.text('text80')}</span><span {...cms.field('text81', 'text')}>{cms.text('text81')}</span></div>
+          <div><span {...cms.field('text82', 'text', { class: "step-no" })}>{cms.text('text82')}</span><span {...cms.field('text83', 'text')}>{cms.text('text83')}</span></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="paw-field" aria-hidden="true"></div>
+    <div class="container-x">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="Pawfect BD home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="16.2" rx="6.2" ry="4.8"></ellipse><ellipse cx="5.3" cy="9.2" rx="2.4" ry="3.2" transform="rotate(-18 5.3 9.2)"></ellipse><ellipse cx="9.8" cy="6.9" rx="2.4" ry="3.2" transform="rotate(-6 9.8 6.9)"></ellipse><ellipse cx="14.4" cy="6.9" rx="2.4" ry="3.2" transform="rotate(7 14.4 6.9)"></ellipse><ellipse cx="18.7" cy="9.4" rx="2.1" ry="2.9" transform="rotate(20 18.7 9.4)"></ellipse></svg>
+            </span>
+            <span class="brand-word"><span {...cms.field('text84', 'text')}>{cms.text('text84')}</span><span {...cms.field('text85', 'text')}>{cms.text('text85')}</span></span>
+          </a>
+          <p {...cms.field('text86', 'text', { class: "footer-about" })}>{cms.text('text86')}</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" data-social="facebook" aria-label="Pawfect BD on Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" data-social="instagram" aria-label="Pawfect BD on Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" data-social="youtube" aria-label="Pawfect BD on YouTube"><i data-lucide="youtube"></i></a>
+            <a href="#" data-social="tiktok" aria-label="Pawfect BD on TikTok"><i data-lucide="music-2"></i></a>
+            <a href="#" data-wa="Hi Pawfect BD, I have a question about my pet." aria-label="Chat on WhatsApp"><i data-lucide="message-circle"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 {...cms.field('text87', 'text', { class: "footer-heading" })}>{cms.text('text87')}</h3>
+          <div class="footer-links">
+            <a {...cms.field('link15', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link15.text')}</span></a>
+            <a {...cms.field('link16', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link16.text')}</span></a>
+            <a {...cms.field('link17', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link17.text')}</span></a>
+            <a {...cms.field('link18', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link18.text')}</span></a>
+            <a {...cms.field('link19', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link19.text')}</span></a>
+          </div>
+        </div>
+        <div>
+          <h3 {...cms.field('text88', 'text', { class: "footer-heading" })}>{cms.text('text88')}</h3>
+          <div class="footer-links">
+            <a {...cms.field('link20', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link20.text')}</span></a>
+            <a {...cms.field('link21', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link21.text')}</span></a>
+            <a {...cms.field('link22', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link22.text')}</span></a>
+            <a {...cms.field('link23', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link23.text')}</span></a>
+            <a {...cms.field('link24', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link24.text')}</span></a>
+          </div>
+        </div>
+        <div>
+          <h3 {...cms.field('text89', 'text', { class: "footer-heading" })}>{cms.text('text89')}</h3>
+          <div class="footer-links">
+            <a class="footer-link" href="/policy#delivery"><span {...cms.field('text90', 'text')}>{cms.text('text90')}</span> <span data-config="delivery-inside" {...cms.field('text91', 'text')}>{cms.text('text91')}</span> <span {...cms.field('text92', 'text')}>{cms.text('text92')}</span> <span data-config="delivery-outside" {...cms.field('text93', 'text')}>{cms.text('text93')}</span> <span {...cms.field('text94', 'text')}>{cms.text('text94')}</span></a>
+            <a {...cms.field('link25', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link25.text')}</span></a>
+            <a {...cms.field('link26', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link26.text')}</span></a>
+            <a {...cms.field('link27', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link27.text')}</span></a>
+            <a {...cms.field('link28', 'link', { class: "footer-link" })}><span data-cms-text>{cms.text('link28.text')}</span></a>
+          </div>
+        </div>
+        <div>
+          <h3 {...cms.field('text95', 'text', { class: "footer-heading" })}>{cms.text('text95')}</h3>
+          <div class="footer-contact">
+            <a data-wa="Hi Pawfect BD, I have a question about my pet.">
+              <i data-lucide="message-circle"></i>
+              <span><span {...cms.field('text96', 'text')}>{cms.text('text96')}</span><br /><span data-config="phone" {...cms.field('text97', 'text', { class: "muted" })}>{cms.text('text97')}</span></span>
+            </a>
+            <a data-phone-link="" href="tel:+8801817807594"><i data-lucide="phone"></i><span data-config="phone" {...cms.field('text98', 'text')}>{cms.text('text98')}</span></a>
+            <a data-email-link="" href="mailto:hello@pawfectbd.com"><i data-lucide="mail"></i><span data-config="email" {...cms.field('text99', 'text')}>{cms.text('text99')}</span></a>
+            <div style="display:flex;gap:.55rem;align-items:flex-start">
+              <i data-lucide="map-pin" style="width:16px;height:16px;margin-top:.15rem;flex:none;color:var(--primary)"></i>
+              <span data-config="address" {...cms.field('text100', 'text')}>{cms.text('text100')}</span>
+            </div>
+            <div style="display:flex;gap:.55rem;align-items:flex-start">
+              <i data-lucide="clock" style="width:16px;height:16px;margin-top:.15rem;flex:none;color:var(--primary)"></i>
+              <span><span data-config="hours" {...cms.field('text101', 'text')}>{cms.text('text101')}</span><br /><span data-config="hours-friday" {...cms.field('text102', 'text', { class: "muted" })}>{cms.text('text102')}</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-cta">
+        <div>
+          <h3 {...cms.field('text103', 'text')}>{cms.text('text103')}</h3>
+          <p {...cms.field('text104', 'text')}>{cms.text('text104')}</p>
+        </div>
+        <a class="btn btn-wa" data-wa="Hi Pawfect BD, please send me weekly pet care tips.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.54 2 2.08 6.46 2.08 11.96c0 1.76.46 3.45 1.33 4.95L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.09.81.83-3.01-.2-.31a8.14 8.14 0 0 1-1.25-4.32c0-4.5 3.66-8.16 8.16-8.16 4.5 0 8.16 3.66 8.16 8.16 0 4.5-3.66 8.17-8.16 8.17Zm4.47-6.11c-.24-.12-1.45-.71-1.67-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42-.14-.01-.3-.01-.46-.01-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.45-.59 1.65-1.17.2-.57.2-1.06.14-1.17-.06-.11-.22-.17-.46-.29Z"></path></svg> <span {...cms.field('text105', 'text')}>{cms.text('text105')}</span> </a>
+      </div>
+
+      <div class="footer-steps" aria-label="How ordering works">
+        <div class="footer-step"><span {...cms.field('text106', 'text', { class: "step-no" })}>{cms.text('text106')}</span><div><strong {...cms.field('text107', 'text')}>{cms.text('text107')}</strong><span {...cms.field('text108', 'text')}>{cms.text('text108')}</span></div></div>
+        <div class="footer-step"><span {...cms.field('text109', 'text', { class: "step-no" })}>{cms.text('text109')}</span><div><strong {...cms.field('text110', 'text')}>{cms.text('text110')}</strong><span {...cms.field('text111', 'text')}>{cms.text('text111')}</span></div></div>
+        <div class="footer-step"><span {...cms.field('text112', 'text', { class: "step-no" })}>{cms.text('text112')}</span><div><strong {...cms.field('text113', 'text')}>{cms.text('text113')}</strong><span {...cms.field('text114', 'text')}>{cms.text('text114')}</span></div></div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-config="year" {...cms.field('text115', 'text')}>{cms.text('text115')}</span> <span data-config="brand" {...cms.field('text116', 'text')}>{cms.text('text116')}</span><span {...cms.field('text117', 'text')}>{cms.text('text117')}</span></p>
+        <div class="footer-bottom-links">
+          <a {...cms.field('link29', 'link')}><span data-cms-text>{cms.text('link29.text')}</span></a>
+          <a {...cms.field('link30', 'link')}><span data-cms-text>{cms.text('link30.text')}</span></a>
+          <a {...cms.field('link31', 'link')}><span data-cms-text>{cms.text('link31.text')}</span></a>
+          <a {...cms.field('link32', 'link')}><span data-cms-text>{cms.text('link32.text')}</span></a>
+        </div>
+        <div class="pay-chips" aria-label="Payment methods">
+          <span {...cms.field('text118', 'text', { class: "pay-chip" })}>{cms.text('text118')}</span>
+          <span {...cms.field('text119', 'text', { class: "pay-chip" })}>{cms.text('text119')}</span>
+          <span {...cms.field('text120', 'text', { class: "pay-chip" })}>{cms.text('text120')}</span>
+        </div>
+        <a {...cms.field('link33', 'link', { class: "footer-top-btn" })}><span data-cms-text>{cms.text('link33.text')}</span> <i data-lucide="arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="bag-overlay" aria-hidden="true">
+    <div class="scrim" data-close-overlay=""></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+      <div class="drawer-head">
+        <div>
+          <span {...cms.field('text121', 'text', { class: "eyebrow" })}>{cms.text('text121')}</span>
+          <h2 id="bag-title"><span {...cms.field('text122', 'text')}>{cms.text('text122')}</span> <span id="bag-title-count"></span></h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-bag="" data-autofocus="" aria-label="Close bag"><i data-lucide="x"></i></button>
+      </div>
+      <div class="drawer-scroll" id="cart-items"></div>
+      <div class="drawer-foot is-empty" id="bag-footer">
+        <div class="subtotal-row"><span {...cms.field('text123', 'text')}>{cms.text('text123')}</span><strong id="bag-subtotal" {...cms.field('text124', 'text')}>{cms.text('text124')}</strong></div>
+        <p id="bag-delivery-note" {...cms.field('text125', 'text', { class: "drawer-note" })}>{cms.text('text125')}</p>
+        <a data-close-bag="" {...cms.field('link34', 'link', { class: "btn btn-primary btn-block" })}><span data-cms-text>{cms.text('link34.text')}</span> <i data-lucide="arrow-right"></i></a>
+        <a style="margin-top:.5rem" data-close-bag="" {...cms.field('link35', 'link', { class: "btn btn-ghost btn-block" })}><span data-cms-text>{cms.text('link35.text')}</span></a>
+      </div>
+    </aside>
+  </div>
+
+  <div class="overlay" id="nav-overlay" aria-hidden="true">
+    <div class="scrim" data-close-overlay=""></div>
+    <div class="nav-panel" role="dialog" aria-modal="true" aria-labelledby="nav-title">
+      <div class="nav-panel-head">
+        <a class="brand" href="/" aria-label="Pawfect BD home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="16.2" rx="6.2" ry="4.8"></ellipse><ellipse cx="5.3" cy="9.2" rx="2.4" ry="3.2" transform="rotate(-18 5.3 9.2)"></ellipse><ellipse cx="9.8" cy="6.9" rx="2.4" ry="3.2" transform="rotate(-6 9.8 6.9)"></ellipse><ellipse cx="14.4" cy="6.9" rx="2.4" ry="3.2" transform="rotate(7 14.4 6.9)"></ellipse><ellipse cx="18.7" cy="9.4" rx="2.1" ry="2.9" transform="rotate(20 18.7 9.4)"></ellipse></svg>
+          </span>
+          <span class="brand-word"><span {...cms.field('text126', 'text')}>{cms.text('text126')}</span><span {...cms.field('text127', 'text')}>{cms.text('text127')}</span></span>
+        </a>
+        <button type="button" class="icon-btn" data-close-menu="" data-autofocus="" aria-label="Close menu"><i data-lucide="x"></i></button>
+      </div>
+      <div class="nav-panel-body">
+        <form class="filter-search" action="/" method="get" role="search" style="margin-bottom:1.2rem">
+          <i data-lucide="search"></i>
+          <label for="nav-q" {...cms.field('text128', 'text', { class: "sr-only" })}>{cms.text('text128')}</label>
+          <input id="nav-q" name="q" type="search" placeholder="Search the shop…" autocomplete="off" />
+          <button type="submit" class="icon-btn" aria-label="Search"><i data-lucide="arrow-right"></i></button>
+        </form>
+        <nav class="nav-mobile-links" aria-label="Mobile">
+          <a style="--i:0" {...cms.field('link36', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link36.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+          <a style="--i:1" {...cms.field('link37', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link37.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+          <a style="--i:2" {...cms.field('link38', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link38.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+          <a style="--i:3" {...cms.field('link39', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link39.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+          <a style="--i:4" {...cms.field('link40', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link40.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+          <a style="--i:5" {...cms.field('link41', 'link', { class: "nav-mobile-link" })}><span data-cms-text>{cms.text('link41.text')}</span> <i data-lucide="arrow-up-right"></i></a>
+        </nav>
+        <div class="nav-mobile-foot">
+          <div class="nav-theme-row">
+            <span {...cms.field('text129', 'text')}>{cms.text('text129')}</span>
+            <button class="icon-btn theme-toggle" type="button" data-theme-toggle="" aria-label="Switch to dark theme" aria-pressed="false">
+              <i data-lucide="sun" class="icon-sun"></i><i data-lucide="moon" class="icon-moon"></i>
+            </button>
+          </div>
+          <a class="btn btn-wa btn-block" data-wa="Hi Pawfect BD, I have a question about my pet."><i data-lucide="message-circle"></i> <span {...cms.field('text130', 'text')}>{cms.text('text130')}</span></a>
+          <p {...cms.field('text131', 'text', { class: "nav-delivery-note" })}>{cms.text('text131')}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="wa-bubble" id="wa-bubble" href="#" target="_blank" rel="noopener" aria-label="Chat with Pawfect BD on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.54 2 2.08 6.46 2.08 11.96c0 1.76.46 3.45 1.33 4.95L2 22l5.2-1.36a9.9 9.9 0 0 0 4.84 1.25c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.09.81.83-3.01-.2-.31a8.14 8.14 0 0 1-1.25-4.32c0-4.5 3.66-8.16 8.16-8.16 4.5 0 8.16 3.66 8.16 8.16 0 4.5-3.66 8.17-8.16 8.17Zm4.47-6.11c-.24-.12-1.45-.71-1.67-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.41-.55-.42-.14-.01-.3-.01-.46-.01-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.45-.59 1.65-1.17.2-.57.2-1.06.14-1.17-.06-.11-.22-.17-.46-.29Z"></path></svg>
+    <span {...cms.field('text132', 'text', { class: "wa-tip" })}>{cms.text('text132')}</span>
+  </a>
+
+  <button class="back-top" id="back-top" type="button" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script is:inline src="/assets/js/config.js"></script>
+  <script is:inline src="/assets/js/products.js"></script>
+  <script is:inline src="/assets/js/store.js"></script>
+  <script is:inline src="/assets/js/app.js"></script>
+  <script is:inline src="/assets/js/checkout.js"></script>
+
+
+
+</BaseLayout>

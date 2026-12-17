@@ -1,0 +1,99 @@
+{
+  "title": "Pawfect BD — Pet Food, Toys & Grooming in Banani, Dhaka",
+  "description": "Pet shop and pet care in Banani, Dhaka. Food, litter, toys and accessories for cats, dogs, birds and fish, plus grooming and vet appointments. Cash on delivery and WhatsApp ordering.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/3945402/pexels-photo-3945402.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Pawfect BD — Happy pets, happy homes",
+    "description": "Food, toys and gentle care for cats, dogs, birds and fish. Delivered across Bangladesh, ordered on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "PetStore",
+    "name": "Pawfect BD",
+    "description": "Pet shop and pet care in Banani, Dhaka. Food, litter, toys and accessories for cats, dogs, birds and fish, plus grooming and vet appointments.",
+    "image": "https://images.pexels.com/photos/3945402/pexels-photo-3945402.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "telephone": "+8801817807594",
+    "email": "hello@pawfectbd.com",
+    "priceRange": "৳৳",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "Cash on Delivery, bKash, Nagad",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 4, House 27, Road 11, Banani",
+      "addressLocality": "Dhaka",
+      "postalCode": "1213",
+      "addressCountry": "BD"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "opens": "10:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "15:00",
+        "closes": "20:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "480"
+    },
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Full Groom & Style"
+        },
+        "priceCurrency": "BDT",
+        "price": "1800"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vet Health Check"
+        },
+        "priceCurrency": "BDT",
+        "price": "800"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Home Vaccination Visit"
+        },
+        "priceCurrency": "BDT",
+        "price": "1500"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8EE\">"
+  ]
+}

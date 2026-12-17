@@ -1,0 +1,73 @@
+{
+  "title": "Grooming & Vet Appointments — Pawfect BD",
+  "description": "Request grooming, vet checks, vaccination visits, boarding or puppy training at Pawfect BD in Banani, Dhaka. Confirmed on WhatsApp, paid at the shop.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/19145879/pexels-photo-19145879.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Grooming & Vet Appointments — Pawfect BD",
+    "description": "Gentle grooming and vet care for cats and dogs in Dhaka. Request a slot on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Pawfect BD grooming and veterinary care",
+    "serviceType": "Pet grooming and veterinary appointments",
+    "provider": {
+      "@type": "PetStore",
+      "name": "Pawfect BD",
+      "telephone": "+8801817807594"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Dhaka"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Care services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full Groom & Style"
+          },
+          "price": "1800",
+          "priceCurrency": "BDT"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Bath & Blow-Dry"
+          },
+          "price": "1200",
+          "priceCurrency": "BDT"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Vet Health Check"
+          },
+          "price": "800",
+          "priceCurrency": "BDT"
+        }
+      ]
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8EE\">"
+  ]
+}

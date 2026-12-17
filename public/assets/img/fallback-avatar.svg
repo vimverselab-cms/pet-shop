@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Customer avatar placeholder">
+  <rect width="240" height="240" fill="#FFF1DF"/>
+  <circle cx="120" cy="96" r="38" fill="#FFB27A"/>
+  <path d="M52 214c6-42 32-64 68-64s62 22 68 64z" fill="#FF8A3D"/>
+  <g fill="#FFF8EE">
+    <ellipse cx="120" cy="176" rx="30" ry="24"/>
+    <ellipse cx="91" cy="140" rx="11" ry="16" transform="rotate(-18 91 140)"/>
+    <ellipse cx="111" cy="128" rx="11" ry="16" transform="rotate(-6 111 128)"/>
+    <ellipse cx="132" cy="128" rx="11" ry="16" transform="rotate(7 132 128)"/>
+    <ellipse cx="151" cy="141" rx="10" ry="15" transform="rotate(20 151 141)"/>
+  </g>
+</svg>

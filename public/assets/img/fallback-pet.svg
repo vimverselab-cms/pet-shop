@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Pawfect BD image placeholder">
+  <rect width="800" height="800" fill="#FFF1DF"/>
+  <circle cx="400" cy="360" r="190" fill="#FFE2C4"/>
+  <g fill="#FF8A3D">
+    <ellipse cx="400" cy="430" rx="92" ry="72"/>
+    <ellipse cx="312" cy="318" rx="34" ry="48" transform="rotate(-18 312 318)"/>
+    <ellipse cx="372" cy="280" rx="34" ry="48" transform="rotate(-6 372 280)"/>
+    <ellipse cx="438" cy="280" rx="34" ry="48" transform="rotate(7 438 280)"/>
+    <ellipse cx="498" cy="320" rx="31" ry="45" transform="rotate(20 498 320)"/>
+  </g>
+  <text x="400" y="620" text-anchor="middle" font-family="'Baloo 2', 'Nunito', ui-rounded, system-ui, sans-serif" font-size="46" font-weight="800" fill="#2E2219">Pawfect BD</text>
+  <text x="400" y="666" text-anchor="middle" font-family="'Nunito', system-ui, sans-serif" font-size="24" font-weight="700" fill="#7B6555">Photo coming soon</text>
+</svg>

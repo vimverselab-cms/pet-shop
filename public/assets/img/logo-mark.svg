@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pawfect BD paw mark">
+  <g fill="#FF8A3D">
+    <ellipse cx="32" cy="43" rx="13.5" ry="10.5"/>
+    <ellipse cx="17.5" cy="26" rx="5.2" ry="7.2" transform="rotate(-18 17.5 26)"/>
+    <ellipse cx="26.5" cy="20.5" rx="5.2" ry="7.2" transform="rotate(-6 26.5 20.5)"/>
+    <ellipse cx="37" cy="20.5" rx="5.2" ry="7.2" transform="rotate(7 37 20.5)"/>
+    <ellipse cx="46.2" cy="26.6" rx="4.8" ry="6.8" transform="rotate(20 46.2 26.6)"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#ff8a3d",
+    "primaryContrast": "#3a1b06",
+    "background": "#fff8ee",
+    "surface": "#ffffff",
+    "surfaceAlt": "#fff6e9",
+    "text": "#2e2219",
+    "muted": "#7b6555",
+    "border": "#eddcc7"
+  },
+  "fonts": {
+    "heading": "'\"Baloo 2\"', 'ui-rounded', system-ui, sans-serif",
+    "body": "'Nunito', system-ui, -apple-system, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}
